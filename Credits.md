@@ -15,3 +15,4 @@
 
 # Sounds
 1. [Bird in Rain](http://soundbible.com/2006-Bird-In-Rain.html) by Mike Koenig
+2. Reading of the title and author of the book by Brent Yurek (me)
