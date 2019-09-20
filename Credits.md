@@ -1,6 +1,6 @@
 # Models
 ## Front Cover
-![](https://imgur.com/9DpXLyb.png)
+![](https://byurek2.people.uic.edu/cs428/images/project1/coverlayout.png)
 1. [Lightbulb](https://3dwarehouse.sketchup.com/model/a9a70608d2faa20763cd81c1b401a16/Lightbulb) by Nick B. (Cord and light source added by me)
 2. [SnowMan](https://3dwarehouse.sketchup.com/model/17c33e3ae815cb633087f84b199fd297/SnowMan) by Jake
 3. [Turtle](https://3dwarehouse.sketchup.com/model/d39f0c94-2172-4ac7-a148-ee07ccedbd12/Turtle) by Max M.
@@ -10,7 +10,7 @@
 7. Edge sign by Brent Yurek (me)
 
 ## Back Cover
-![](https://imgur.com/7rLu3GN.png)
+![](https://byurek2.people.uic.edu/cs428/images/project1/star.png)
 8. [star](https://3dwarehouse.sketchup.com/model/121684500bf4fdeb6edc0d757feeb6b/star) by Elfpainter
 
 # Sounds
